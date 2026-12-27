@@ -1,0 +1,1 @@
+For your own sum, take the point at row 1, column 0. It needs the numbers in rows 1, 2 and 3 and in columns 0, 1 and 2 of `pictures/small.txt`. Rows and columns are counted from 0, and the first line of the file is only its size.

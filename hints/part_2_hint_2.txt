@@ -1,0 +1,1 @@
+A row has 1 first point and 9 other points. Add up the reads. Then add one tick for each point, because sending a point takes a tick too.

@@ -1,0 +1,1 @@
+Look at the trace from a few ticks before the first wrong point. Compare the columns that the chip reads there with the columns that the rule asks for.

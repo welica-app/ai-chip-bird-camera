@@ -1,0 +1,1 @@
+Look at where the stars are in `small.txt` for `three.v`, and where they are for `half.v`. Are they in one place, or everywhere?

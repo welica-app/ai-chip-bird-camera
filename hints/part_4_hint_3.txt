@@ -1,0 +1,1 @@
+A new row in `three.v` has to begin just as the first row does. Look at the lines after `if (reset)`. `col` and `right` both get a value there. Give both of them the same values under `// the next row`. One without the other is not enough. In `half.v`, the lower half of each number is gone, and no line can bring it back.

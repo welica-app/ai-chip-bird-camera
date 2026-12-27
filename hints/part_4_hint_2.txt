@@ -1,0 +1,1 @@
+For `three.v`, use the trace at its first wrong point, as you did in part 3. Which column should be there and is not? For `half.v`, look at what it does with a number before it keeps it.

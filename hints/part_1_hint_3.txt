@@ -1,0 +1,1 @@
+Put the printed picture of `first.txt` beside the one of `small.txt`. How many rows of new points does each have? In which of these rows is there a star?

@@ -1,0 +1,1 @@
+How many new points does a row have when the picture is 5 wide? And how many rows of points are there when it is 20 high?

@@ -1,0 +1,1 @@
+For `new.v`, your count should be 36 reads for one row and 216 for the picture. If the run says something else, divide the difference by 3, because a column has 3 numbers. Then compare it with the number of rows that have a star.

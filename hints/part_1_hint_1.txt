@@ -1,0 +1,1 @@
+Look at the numbers with a star in `small.txt`. In which rows are they, and in which columns?

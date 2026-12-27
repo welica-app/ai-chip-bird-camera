@@ -1,0 +1,1 @@
+In `small.txt`, start the trace at tick 44 and write down the column of every read up to tick 50. Then do the same for the first point of the picture, from tick 1. What is different?

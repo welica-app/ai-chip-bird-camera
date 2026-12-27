@@ -1,0 +1,1 @@
+The plan of each version says what happens for the first point of a row, and what happens for every other point. Count these two kinds apart.

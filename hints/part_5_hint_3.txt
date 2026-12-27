@@ -1,0 +1,1 @@
+For `old.v`, count 3 points x 9 reads x 18 rows. For your version, take the plan from the letter of part 4: 9 reads for the first point of a row, then 6 for each of the other two, if you chose `three.v`. For the handover, copy the two lines that you used, and write down what they must print.
